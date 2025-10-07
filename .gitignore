@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.env
+.venv/
+venv/
+ENV/
+.pip-cache/
+
+# Streamlit
+.streamlit/
+
+# Data and caches
+cache/
+models/
+outputs/
+*.parquet
+*.feather
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
